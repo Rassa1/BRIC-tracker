@@ -1002,3 +1002,4 @@ time,weekday,hour,count,capacity,percent,status,source_last_updated,south,northe
 2026-11-29 14:00,Sunday,14,10,280,3.6,open,2026-11-29 13:59,1,4,4,1,
 2026-11-29 14:30,Sunday,14,10,280,3.6,open,2026-11-29 13:59,1,4,4,1,
 2026-11-29 15:00,Sunday,15,10,280,3.6,open,2026-11-29 13:59,1,4,4,1,
+2026-11-29 15:30,Sunday,15,8,280,2.9,open,2026-11-29 15:15,0,1,5,2,
