@@ -1388,3 +1388,4 @@ time,weekday,hour,count,capacity,percent,status,source_last_updated,south,northe
 2026-12-07 07:30,Monday,7,6,280,2.1,open,2026-12-07 07:01,0,2,4,0,
 2026-12-07 08:00,Monday,8,6,280,2.1,open,2026-12-07 07:01,0,2,4,0,
 2026-12-07 08:03,Monday,8,6,280,2.1,open,2026-12-07 07:01,0,2,4,0,
+2026-12-07 08:30,Monday,8,13,280,4.6,open,2026-12-07 08:05,0,2,9,2,
