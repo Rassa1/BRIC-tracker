@@ -1717,3 +1717,4 @@ time,weekday,hour,count,capacity,percent,status,source_last_updated,south,northe
 2026-12-13 22:30,Sunday,22,19,280,6.8,open,2026-12-13 16:13,0,6,9,4,
 2026-12-13 23:00,Sunday,23,19,280,6.8,open,2026-12-13 16:13,0,6,9,4,
 2026-12-13 23:30,Sunday,23,19,280,6.8,open,2026-12-13 16:13,0,6,9,4,
+2026-12-14 00:00,Monday,0,19,280,6.8,open,2026-12-13 16:13,0,6,9,4,
