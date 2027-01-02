@@ -2719,3 +2719,4 @@ time,weekday,hour,count,capacity,percent,status,source_last_updated,south,northe
 2027-01-02 09:30,Saturday,9,16,280,5.7,open,2026-12-18 17:07,3,3,6,4,
 2027-01-02 10:00,Saturday,10,16,280,5.7,open,2026-12-18 17:07,3,3,6,4,
 2027-01-02 10:30,Saturday,10,1,280,0.4,open,2027-01-02 10:08,0,1,0,0,
+2027-01-02 11:00,Saturday,11,3,280,1.1,open,2027-01-02 10:57,0,1,1,1,
